@@ -1,0 +1,56 @@
+@import 'tailwindcss';
+
+@theme {
+  --color-canvas: #FFFFFF;
+  --color-band: #F3F4F6;
+  --color-trust-dark: #111827;
+  --color-cta: #EA580C;
+  --color-cta-hover: #C2410C;
+  --color-cta-ink: #C2410C;
+  --color-safe: #16A34A;
+  --color-safe-ink: #15803D;
+  --color-safe-bg: #F0FDF4;
+  --color-urgency-tint: #FFF7ED;
+  --color-ink: #111827;
+  --color-muted: #374151;
+  --color-border-crisp: #E5E7EB;
+
+  --font-display: var(--font-dm-sans), system-ui, sans-serif;
+  --font-sans: var(--font-inter), system-ui, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  --radius-card: 0.75rem;
+  --radius-btn: 0.5rem;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: var(--color-canvas);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    background-color: var(--color-canvas);
+    color: var(--color-ink);
+    overflow-x: clip;
+  }
+
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-display);
+  }
+}
+
+.shadow-callback {
+  box-shadow: 0 20px 40px -15px rgba(17, 24, 39, 0.15);
+}
+
+.below-fold {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 600px;
+}
